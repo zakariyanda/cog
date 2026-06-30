@@ -8,7 +8,7 @@ require (
 	github.com/creack/pty v1.1.24
 	github.com/docker/cli v29.4.0+incompatible
 	github.com/docker/docker v28.5.2+incompatible
-	github.com/docker/go-connections v0.6.0
+	github.com/docker/go-connections v0.7.0
 	github.com/getkin/kin-openapi v0.135.0
 	github.com/gofrs/flock v0.13.0
 	github.com/google/go-containerregistry v0.21.4
